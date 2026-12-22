@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "name": "NPU King Models",
+  "updated": "2026-12-22",
+  "release_tag": "models-v1",
+  "models": [
+    {
+      "id": "qwen3.5-0.8b",
+      "display_name": "Qwen3.5-0.8B",
+      "role": "On-device OCR cleanup, text Q&A, and optional vision OCR (vision requires projector)",
+      "base_model": "Qwen/Qwen3.5-0.8B",
+      "source_repo": "ggml-org/Qwen3.5-0.8B-GGUF",
+      "source_revision": "1c0b5292de5ccd62235595d1557c0d70d46c3d9d",
+      "license": "Apache-2.0",
+      "runtime": "llama.cpp v1.2.0, CPU-only (arm64-v8a), NPU King 0.7.0+",
+      "n_ctx": 4096,
+      "files": [
+        {
+          "name": "Qwen3.5-0.8B-Q4_0.gguf",
+          "role": "text_model",
+          "quantization": "Q4_0",
+          "size_bytes": 563036064,
+          "sha256": "57d1997790d1744fba5b40a7317df71ea5e2acee28c47e78f0cce39c0703f8cf",
+          "url": "https://github.com/tehNate/npu-king-models/releases/download/models-v1/Qwen3.5-0.8B-Q4_0.gguf"
+        },
+        {
+          "name": "mmproj-Qwen3.5-0.8B-Q8_0.gguf",
+          "role": "vision_projector",
+          "quantization": "Q8_0",
+          "optional": true,
+          "size_bytes": 115923616,
+          "sha256": "6c956be1be0cedf25f0c0452c0ec3d084608a5207ffca064f28ced88ace4d84d",
+          "url": "https://github.com/tehNate/npu-king-models/releases/download/models-v1/mmproj-Qwen3.5-0.8B-Q8_0.gguf"
+        }
+      ]
+    }
+  ]
+}

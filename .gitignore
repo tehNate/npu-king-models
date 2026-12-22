@@ -1,0 +1,5 @@
+# Model weights live in GitHub Releases, not in Git history.
+*.gguf
+*.gguf.part
+*.bin
+*.safetensors
